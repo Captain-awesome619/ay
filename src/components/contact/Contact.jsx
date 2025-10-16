@@ -97,9 +97,9 @@ const Contact = () => {
           <article className="contact__option">
             <MdOutlineEmail className="contact__option-icon" />
             <h4>Email</h4>
-            <h5>Ogunsolatoluwalase@gmail.com</h5>
+            <h5>oyeniyan2000@gmail.come</h5>
             <a
-              href="mailto:Ogunsolatoluwalase@gmail.com"
+              href="mailto:oyeniyan2000@gmail.come"
               target="_blank"
               rel="noreferrer"
             >
@@ -110,7 +110,7 @@ const Contact = () => {
           <article className="contact__option">
             <AiOutlineTwitter className="contact__option-icon" />
             <h4>Twitter</h4>
-            <h5>lord_awesomee</h5>
+            <h5>HeywhyRex</h5>
             <a
               href="https://twitter.com/lord_awesomee"
               target="_blank"
@@ -124,7 +124,7 @@ const Contact = () => {
             <BsWhatsapp className="contact__option-icon" />
             <h4>WhatsApp</h4>
             <a
-              href="https://Wa.me/+2348167160663"
+              href="https://Wa.me/+2348168848735"
               target="_blank"
               rel="noreferrer"
             >

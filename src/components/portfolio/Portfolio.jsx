@@ -143,7 +143,7 @@ const settings = {
     <h5>My Recent Projects and Certifications(Please check Resume for Certfication links)</h5>
     <div className='segments'>
 <h2 onClick={() => switchstate("projects")} className={ state ==="projects" ? "projectactive" : ""}>Projects</h2>
-<h2 onClick={() => switchstate("cert")} className={ state ==="cert" ? "certactive" : ""}>Certfications</h2>
+
 </div>
 <motion.div
 

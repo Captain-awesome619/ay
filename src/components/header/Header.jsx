@@ -33,7 +33,7 @@ const Header = () => {
 
             {/* h1 slides in from left */}
             <h1 ref={h1Ref} className="multi">
-              Ogunsola Toluwalase
+             Oyeniyan Ayomide
             </h1>
 
             {/* h6 slides in from right */}

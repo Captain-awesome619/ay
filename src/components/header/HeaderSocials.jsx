@@ -6,8 +6,8 @@ import React from 'react'
 const HeaderSocials = () => {
   return (
     <div className='header__socials'>
-    <a href="http://www.linkedin.com/in/toluwalase-ogunsola-5a5719235" target="_blank" rel='noreferrer'><BsLinkedin/></a>
-    <a href="https://github.com/Captain-awesome619" target="_blank" rel='noreferrer'><FaGithub/></a>
+    <a href="https://www.linkedin.com/in/ayomide-oyeniyan-60382a23a" target="_blank" rel='noreferrer'><BsLinkedin/></a>
+    <a href="https://github.com/HeywhyREX" target="_blank" rel='noreferrer'><FaGithub/></a>
   
     </div>
   )

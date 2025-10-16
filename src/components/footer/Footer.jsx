@@ -22,12 +22,12 @@ const Footer = () => {
 
       <div className="footer__socials">
         <a href="https://twitter.com/lord_awesomee"><IoLogoTwitter/></a>
-        <a href="https://github.com/Captain-awesome619"><FaGithubSquare/></a>
-        <a href="http://www.linkedin.com/in/toluwalase-ogunsola-5a5719235"><FaLinkedin /></a>
+        <a href="https://github.com/HeywhyREX"><FaGithubSquare/></a>
+        <a href="https://www.linkedin.com/in/ayomide-oyeniyan-60382a23a"><FaLinkedin /></a>
       </div>
 
       <div className="footer__copyright">
-        <small>&copy; Ogunsola toluwalase. All rights reserved.</small>
+        <small>&copy; Oyeniyan Ayomide. All rights reserved.</small>
       </div>
     </footer>
 </div>
