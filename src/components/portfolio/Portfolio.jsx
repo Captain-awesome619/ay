@@ -35,14 +35,7 @@ const data = [
     demo: 'https://safehood-2ipr.onrender.com/'
 
   },
-  {
-    id: 12,
-    image: IMG12,
-    title: 'Xtrempay’s desktop-only landing page showcases a clean, modular UI with bold hero text and app mockups, enhanced by GSAP-powered fade, slide, and stagger animations that bring each section to life with a smooth, engaging flow.',
-    github: 'https://github.com/xtrempaynigeria/xtremepay_website',
-    demo: 'https://www.xtrempay.com/'
-
-  },
+  
   {
     id: 8,
     image: IMG8,
@@ -50,22 +43,8 @@ const data = [
     github: 'https://github.com/Captain-awesome619/awesometube-mobile-App',
     demo: Apk
   },
-  {
-    id: 10,
-    image: IMG9,
-    title: ' a web application that provides in-depth weather information and accurate future forecasts based on the user location. Users can access real-time weather data, including temperature, humidity, wind speed, and atmospheric conditions. The app also allows users to search for and explore weather details for other locations worldwide, ensuring reliable and comprehensive weather insights.',
-    github: 'https://github.com/Captain-awesome619/flance_assesment',
-    demo: 'https://flanceweatherapp.netlify.app/'
-
-  },
-  {
-    id: 9,
-    image: stableflow,
-    title: 'Developed a full-stack Web3 application enabling users to log in using their email and perform live transactions. Built with Next.js for the frontend, styled using Tailwind CSS, and integrated with the Privy React Auth SDK for seamless wallet authentication. Leveraged ethers.js and Moralis among others for Web3 functionalities, ensuring secure and efficient blockchain interactions',
-    github: 'https://github.com/Captain-awesome619/stableflow2',
-    demo: 'https://www.stableflow.online/'
-
-  },
+ 
+  
   {
     id: 5,
     image: IMG5,
@@ -74,52 +53,9 @@ const data = [
     demo: 'https://blog-mnvj.onrender.com/'
 
   },
-  {
-    id: 7,
-    image: IMG7,
-    title: 'A clean and simple responsive product landing page built using React and styled with Tailwind CSS. The design focuses on modern aesthetics, fast performance, and mobile-first responsiveness.it effectively highlights product features and drives user engagement.',
-    github: 'https://github.com/Captain-awesome619/landing_page',
-    demo: 'https://store-landing-page.netlify.app/'
-
-  },
-  {
-    id: 6,
-    image: IMG6,
-    title: 'A dynamic Full-Stack e-commerce application built with Next.js for a fast and responsive frontend,and Sanity.io as the headless CMS for scalable, efficient content management. It features an intuitive UI, and powerful backend capabilities, ensuring a smooth user experience for both shoppers and admins.',
-    github: 'https://github.com/Captain-awesome619/Aesomeinc',
-    demo: 'https://awesome-inc-d54ba6.netlify.app/'
-
-  },
-  {
-    id: 1,
-    image: IMG1,
-    title: 'A responsive, multipurpose landing page designed for a Web Development Agency, featuring smooth animations and a visually appealing layout. It offers an engaging user experience with intuitive navigation, modern design aesthetics, and seamless responsiveness across various devices. ',
-    github: 'https://github.com/Captain-awesome619/cuddly-couscous',
-    demo: 'https://glowing-jelly-c2c776.netlify.app/'
-
-  },
-  {
-    id: 2,
-    image: IMG2,
-    title: 'The Cafena Coffee Business Web Application is built using Vanilla JavaScript, HTML, and native CSS, delivering a smooth and responsive user interface. It features clean, modern design aesthetics tailored for showcasing coffee products or services, ensuring an engaging experience for customers.',
-    github: 'https://github.com/Captain-awesome619/coffee-app',
-    demo: 'https://fanciful-starship-a24bfb.netlify.app/'
-  },
-
-  {
-    id: 3,
-    image: IMG3,
-    title: 'A cryptocurrency tracker app built with React.js and Native CSS. It fetches real-time crypto data using a REST API, providing users with prices, market trends, and search functionality.',
-    github: 'https://github.com/Captain-awesome619/cryptoverse',
-    demo: 'https://crypto-verse-ac724d.netlify.app/'
-  },
-  {
-    id: 4,
-    image: IMG4,
-    title: 'A full-stack Real Estate web application built with Next.js and native CSS, offering advanced search and filter functionality for seamless property browsing. Users can explore various real estate options with a clean, responsive design, ensuring a smooth experience across all devices.',
-    github: 'https://github.com/Captain-awesome619/Realator',
-    demo: 'https://realator-85d0e6.netlify.app/'
-  }
+  
+  
+  
 ]
 
  const Portfolio = () => {
